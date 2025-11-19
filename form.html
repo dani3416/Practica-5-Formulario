@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+    
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" 
+    content="width=device-with, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <link rel="stylesheet" href="styleform.css">
+<title>Formulario</title>
+</head>
+
+<body>
+
+<form autocomplete="off" class="form">
+    <p class="title">Registro</p>
+    <p class="message">Regístrate ahora y tendrás acceso</p>
+
+    <div class="form-group">
+        <label>
+            <input type="text" required>
+            <span>Nombre</span>
+        </label>
+        
+        <label>
+            <input type="text" required>
+            <span>Apellido</span>
+        </label>
+    </div>
+        
+        <label>
+            <input type="text" required>
+            <span>Email</span>
+        </label>
+
+        <label>
+            <input type="password" id="password" 
+            required>
+            <span>Contraseña</span>
+            <span class="icon" id="togglePassword">
+                <i class="far fa-eye-slash"></i>
+            </span>
+        </label>
+
+                <label>
+            <input type="password" 
+            id="passwordConfirm" required>
+            <span>Confirmar contraseña</span>
+            <span class="icon" 
+            id="togglePasswordConfirm">
+                <i class="far fa-eye-slash"></i>
+            </span>
+        </label>
+
+        <label>
+            <input type="date" required>
+            <span>Fecha de nacimiento</span>
+        </label>
+
+
+        <button class="submit">Enviar</button>
+        <p class="signin">
+            ¿Tienes una cuenta?
+            <a href="#">Iniciar sesión</a>
+        </p>
+        
+</form>
+
+
+<script src="main.js"></script>
+
+</body>
+</html>

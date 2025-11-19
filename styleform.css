@@ -1,0 +1,163 @@
+@import url("https://forms.gle/2c2YPELYtqrJnjYGA");
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-image: linear-gradient(
+                0deg,
+        rgba(0,0,0,0.5),
+        rgba(0,0,0,0.5)
+    )
+    ,url("https://i.pinimg.com/originals/6b/71/e0/6b71e0c74e6b42f53de0cefb7884f704.gif");
+    background-size: cover;
+    background-position: center center;
+}
+
+.form{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    max-width: 350px;
+    background: rgba(22, 20, 49, 0.877);
+    padding: 20px;
+    border-radius: 20px;
+    position: relative;
+}
+
+.title{
+    font-size: 35px;
+    font-weight: bold;
+    color: rgb(148, 121, 212);
+    font-weight: 600;
+    letter-spacing: 0.3px;
+    position: relative;
+    text-align: center;
+}
+
+.message,
+.signin {
+    color: rgb(225, 221, 243);
+    font-size: 15px;
+    text-align: center;
+    margin-bottom: 7px;
+}
+
+.signin a{
+    color: rgb(131, 106, 185);
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.signin a:hover{
+    color: rgb(204, 180, 226);
+}
+
+.form-group {
+    display:flex ;
+    width: 100%;
+    gap: 6px;
+}
+
+.form label{
+    position: relative;
+}
+
+.form label input{
+    width: 100%;
+    padding: 10px 10px 20px 10px;
+    outline: none;
+    border: none;
+    border-radius: 10px;
+}
+
+.form label input + span {
+    position: absolute;
+    left: 10px;
+    top: 15px;
+    color: rgb(96, 91, 107);
+    font-size: 0.9em;
+    cursor: text;
+    transition: 0.3 ease;
+}
+
+.form label input:placeholder-shown + span {
+    top: 15px;
+    font-size: 0.9em;
+}
+
+.form label input:focus + span,
+.form label input:valid + span {
+    top: 30px;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+.form label input:valid + span {
+    color: rgb(96, 91, 107);
+}
+
+.form label .icon {
+    position: absolute;
+    top: 50%;
+    right: 10px;
+    transform: translateY(-50%);
+    color: rgb(87, 77, 105);
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 9;
+}
+
+.submit {
+    border: none;
+    outline: none;
+    background: rgb(103, 77, 116);
+    padding: 10px;
+    border-radius: 10px;
+    color: rgb(204, 196, 236);
+    font-size: 18px;
+    transform: 0.3s ease;
+    cursor: pointer;
+}
+
+.submit:hover {
+    background: rgb(72, 53, 107);
+    transition: 0.3s;
+}
+
+
+.form label input[type="date"]:not(:focus):invalid + span {
+    top: 22px;  
+    font-size: 0.9em;
+}
+
+
+.form label input[type="date"]:focus + span,
+.form label input[type="date"]:valid + span {
+    top: 30px;
+    font-size: 0.7em;
+    font-weight: 600;
+}
+
+
+.form label input[type="date"] {
+    color: rgb(90, 86, 110); 
+}
+
+
+.form label input[type="date"]::-webkit-datetime-edit {
+    color: rgb(90, 79, 117);
+}
+
